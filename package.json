@@ -1,0 +1,27 @@
+{
+  "name": "priyanka_negi_websem2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PRIYANKA-NEGI-28/PRIYANKA_NEGI_SEM2_TEST.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/PRIYANKA-NEGI-28/PRIYANKA_NEGI_SEM2_TEST/issues"
+  },
+  "homepage": "https://github.com/PRIYANKA-NEGI-28/PRIYANKA_NEGI_SEM2_TEST#readme",
+  "dependencies": {
+    "ejs": "^6.0.1",
+    "express": "^5.2.1",
+    "mongoose": "^9.7.3",
+    "nodejs": "^0.0.0"
+  }
+}
